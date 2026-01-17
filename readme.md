@@ -34,34 +34,6 @@
 -   **图标库**: [Lucide React](https://lucide.dev/)
 -   **Excel 处理**: [SheetJS (xlsx)](https://sheetjs.com/)
 
-## 🚀 开发指南
-
-### 环境要求
-
--   [Node.js](https://nodejs.org/) (建议 v18+)
--   [Rust](https://www.rust-lang.org/tools/install) (用于构建 Tauri 后端)
-
-### 安装依赖
-
-```bash
-npm install
-```
-
-### 启动开发环境
-
-```bash
-npm run tauri:dev
-```
-此命令将同时启动前端开发服务器和 Tauri 桌面窗口。
-
-### 打包构建
-
-构建生产环境的应用程序（macOS/Windows/Linux）：
-
-```bash
-npm run tauri:build
-```
-构建产物将位于 `src-tauri/target/release/bundle` 目录下。
 
 ## 📝 算法说明
 
@@ -73,5 +45,4 @@ npm run tauri:build
 此算法在处理短文本和长文本时均有较好的表现，且计算效率优于 Levenshtein 编辑距离算法。
 
 ## 📄 许可证
-
-MIT License
+本项目使用 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) 许可证发布。
